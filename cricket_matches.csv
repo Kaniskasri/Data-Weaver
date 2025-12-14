@@ -1,0 +1,22 @@
+date,time,teams,venue,event
+2024-01-15,19:30,CSK vs MI,Chennai,match_start
+2024-01-15,19:45,CSK vs MI,Chennai,six
+2024-01-15,20:15,CSK vs MI,Chennai,wicket
+2024-01-15,21:00,CSK vs MI,Chennai,innings_break
+2024-01-15,21:15,CSK vs MI,Chennai,six
+2024-01-15,21:45,CSK vs MI,Chennai,wicket
+2024-01-15,22:30,CSK vs MI,Chennai,match_end
+2024-01-16,14:30,India vs Australia,Delhi,match_start
+2024-01-16,14:45,India vs Australia,Delhi,six
+2024-01-16,15:30,India vs Australia,Delhi,wicket
+2024-01-16,16:15,India vs Australia,Delhi,innings_break
+2024-01-16,16:30,India vs Australia,Delhi,six
+2024-01-16,17:00,India vs Australia,Delhi,wicket
+2024-01-16,17:45,India vs Australia,Delhi,match_end
+2024-01-17,19:30,RCB vs KKR,Bangalore,match_start
+2024-01-17,19:50,RCB vs KKR,Bangalore,six
+2024-01-17,20:20,RCB vs KKR,Bangalore,wicket
+2024-01-17,21:00,RCB vs KKR,Bangalore,innings_break
+2024-01-17,21:20,RCB vs KKR,Bangalore,six
+2024-01-17,21:50,RCB vs KKR,Bangalore,wicket
+2024-01-17,22:30,RCB vs KKR,Bangalore,match_end
